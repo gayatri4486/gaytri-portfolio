@@ -9,7 +9,7 @@ function About() {
       </h1>
 
       <div className="info-card">
-        <h2>Hello! I'm Gayatri Dadaso Patil</h2>
+        <h2>Hello! I'm Gaytri Dadaso Patil</h2>
 
         <p>
           I am a Computer Science student with a strong interest

@@ -11,7 +11,7 @@ function Home() {
           Hi, I'm <span>Gaytri Patil</span>
         </h1>
 
-        <h2>Computer Science Student | Web Developer</h2>
+        <h2>Masters of Computer Applications Student | Web Developer</h2>
 
         <p className="description">
           I enjoy creating modern, responsive and user-friendly
